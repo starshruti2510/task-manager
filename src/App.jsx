@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './App.css';
 
-// import TaskForm from './components/TaskForm';
+import TaskForm from './components/TaskForm';
 import TaskFilter from './components/TaskFilter';
 import TaskList from './components/TaskList';
 
@@ -47,7 +47,7 @@ function App() {
     <>
       <h1>Task Manager</h1>
 
-     {/* <TaskForm onAddTask={addTask} /> */} 
+     <TaskForm onAddTask={addTask} />
 
       <TaskFilter filter={filter} setFilter={setFilter} />
 

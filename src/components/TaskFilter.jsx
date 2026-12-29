@@ -1,17 +1,18 @@
+const FILTER_OPTIONS = ["All", "Active", "Completed"];
+
 function TaskFilter({ filter, setFilter }) {
   return (
     <div className="filters">
-      <button onClick={() => setFilter("All")}>
-        All
-      </button>
-
-      <button onClick={() => setFilter("Active")}>
-        Active
-      </button>
-
-      <button onClick={() => setFilter("Completed")}>
-        Completed
-      </button>
+      {FILTER_OPTIONS.map((option) => (
+        <button
+          key={option}
+          type="button"
+          className={filter === option ? "active" : ""}
+          onClick={() => setFilter(option)}
+        >
+          {option}
+        </button>
+      ))}
     </div>
   );
 }
