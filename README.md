@@ -1,16 +1,104 @@
-# React + Vite
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b42e912-7aad-48e5-a393-7795e69a5551" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Task Manager
 
-Currently, two official plugins are available:
+A responsive task management application built with React.js and Vite. It allows users to create, manage and organize tasks through a simple and intuitive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add new tasks
+- Mark tasks as completed or active
+- Delete tasks
+- Filter tasks by All, Active and Completed
+- Display an empty-state message
+- Persist tasks using browser localStorage
+- Responsive user interface
+- Component-based React architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the ESLint configuration
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/starshruti2510/task-manager.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd task-manager
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── TaskFilter.jsx
+│   ├── TaskForm.jsx
+│   ├── TaskItem.jsx
+│   └── TaskList.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Team Contributions
+
+### Shruti Sharma
+
+- Initialized the React and Vite project
+- Created the Header and TaskForm components
+- Implemented task input and submission handling
+- Integrated the application components in `App.jsx`
+- Implemented task state management and localStorage persistence
+- Managed GitHub branches, commits and pull requests
+- Improved the application layout and styling
+
+### Vaibhav Magar
+
+- Developed the TaskList and TaskItem components
+- Implemented task completion and deletion functionality
+- Implemented All, Active and Completed filters
+- Added empty-state rendering
+- Collaborated through GitHub branches and pull requests
+
+## Collaboration Workflow
+
+The project was developed collaboratively using feature branches, meaningful commits, pull requests, code reviews and GitHub-based collaboration.
+
+## License
+
+This project was created for educational and internship purposes.
