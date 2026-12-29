@@ -21,6 +21,17 @@ h1 {
   margin-bottom: 25px;
 }
 
+/* Header */
+.app-header {
+  text-align: center;
+}
+
+.app-header p {
+  margin-top: -15px;
+  margin-bottom: 25px;
+  color: #64748b;
+}
+
 /* Task Form */
 .task-form {
   display: flex;
